@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and Checkpoints
+*.pt
+*.pth
+*.ckpt
+mamba_rna_checkpoints/
+
+# System
+.DS_Store
